@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+   Anti-Spyware & Anti-Adware Full Backup Rules (Android 11 and below)
+   Excludes all private application data and databases from backup extraction.
+-->
+<full-backup-content>
+    <exclude domain="database" path="."/>
+    <exclude domain="sharedpref" path="."/>
+    <exclude domain="file" path="."/>
+    <exclude domain="root" path="."/>
+</full-backup-content>

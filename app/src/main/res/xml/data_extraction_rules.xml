@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+   Anti-Spyware & Anti-Adware Data Extraction Rules (Android 12+ / API 31+)
+   Completely disables cloud backup and device transfer of sensitive app data,
+   crypto keys, notes, and local databases to prevent physical extraction and Pegasus forensic dumping.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- Exclude all databases, shared preferences, and app files from cloud extraction -->
+        <exclude domain="database" path="."/>
+        <exclude domain="sharedpref" path="."/>
+        <exclude domain="file" path="."/>
+        <exclude domain="root" path="."/>
+    </cloud-backup>
+    <device-transfer>
+        <!-- Exclude all databases, shared preferences, and app files from device-to-device transfer -->
+        <exclude domain="database" path="."/>
+        <exclude domain="sharedpref" path="."/>
+        <exclude domain="file" path="."/>
+        <exclude domain="root" path="."/>
+    </device-transfer>
+</data-extraction-rules>

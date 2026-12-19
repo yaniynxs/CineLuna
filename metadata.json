@@ -1,0 +1,6 @@
+{
+  "name": "CineLuna",
+  "description": "An elegant, offline-first astronomical tool for predicting crescent moon visibility and exploring the Hijri lunar calendar using advanced physical calculations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
